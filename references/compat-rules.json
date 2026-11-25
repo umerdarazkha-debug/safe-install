@@ -1,0 +1,27 @@
+{
+  "_note": "Compatibility facts used by scripts/compat.py. checked 2026-11-26.",
+  "torch_intel_mac": {
+    "packages": ["torch", "torchvision", "torchaudio", "torchtext", "torchdata"],
+    "last_version_with_macos_x86_64_wheels": "2.2.2",
+    "advice": "Pin torch==2.2.2 (needs Python 3.8 to 3.12 and numpy<2), or avoid torch: use an ONNX or CPU-only alternative, or run on a Linux/Apple Silicon machine.",
+    "source_url": "https://dev-discuss.pytorch.org/t/pytorch-macos-x86-builds-deprecation-starting-january-2024/1690",
+    "verified": true, "checked": "2026-11-26"
+  },
+  "cuda_markers": {
+    "regexes": ["\\+cu\\d{2,3}\\b", "whl/cu\\d{2,3}", "\\bnvidia-[a-z0-9-]+", "\\bcupy-cuda", "\\bonnxruntime-gpu\\b", "\\btensorflow-gpu\\b", "\\bflash[-_]attn\\b", "\\bbitsandbytes\\b", "\\bxformers\\b", "\\bcudatoolkit\\b"],
+    "advice": "Needs an NVIDIA GPU and driver. On a machine without nvidia-smi use the CPU build (for example onnxruntime instead of onnxruntime-gpu, torch from the CPU index) or skip the package.",
+    "verified": false
+  },
+  "known_pins": {
+    "_note": "Pins from the maintainers' own Intel Mac builds, not from an official source.",
+    "faster-whisper": ["av<19"],
+    "mediapipe": ["sentencepiece<0.2.1"],
+    "verified": false
+  },
+  "apt_to_brew": {
+    "ffmpeg": "ffmpeg", "git": "git", "curl": "curl", "jq": "jq", "libsndfile1": "libsndfile",
+    "libsndfile1-dev": "libsndfile", "portaudio19-dev": "portaudio", "poppler-utils": "poppler",
+    "tesseract-ocr": "tesseract", "build-essential": null, "python3-dev": null, "python3-pip": null, "python3-venv": null
+  },
+  "default_python": "3.12"
+}
