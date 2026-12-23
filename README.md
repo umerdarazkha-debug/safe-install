@@ -28,6 +28,10 @@ A regex scan can miss things. Read the findings and the code. Some compatibility
 
 `bash tests/run.sh`. Fixtures are fake: a malicious-looking installer (never executed), a clean skill, and a torch/CUDA requirements repo. A fake `uv` records calls so tests can check that nothing runs without `--apply`.
 
+## Who made this
+
+Built by [Umer Daraz Khan](https://umerdarazkha-debug.github.io/), an SEO and AI search consultant. More free tools are on [my site](https://umerdarazkha-debug.github.io/#tools).
+
 ## License
 
 MIT
